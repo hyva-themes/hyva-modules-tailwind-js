@@ -133,6 +133,7 @@ serving as lightweight alternatives to the official Tailwind CSS plugins.
 | `forms.css` | Basic form element styles, an alternative to `@tailwindcss/forms`. |
 | `validation.css` | Error styles for invalid fields, and utilities for their messages. |
 | `progress.css` | A consistent `<progress>` element across browsers. |
+| `utilities.css` | Small utilities that Tailwind does not ship, such as `stack`, and fixes for some built-in ones. |
 | `fallback.css` | Tailwind v2 and v3 utilities that were removed in v4. |
 
 Each module can also be imported on its own, such as `@hyva-themes/hyva-modules/css/prose.css`.

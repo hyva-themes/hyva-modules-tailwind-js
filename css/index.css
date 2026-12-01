@@ -4,5 +4,6 @@
 @import "./forms.css";
 @import "./progress.css";
 @import "./validation.css";
+@import "./utilities.css";
 
 @import "./fallback.css";

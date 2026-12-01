@@ -1,0 +1,35 @@
+/**
+ * Utilities that Tailwind does not ship, and fixes for built-in utilities
+ */
+
+/* Also hide the details marker of Safari when the summary has the `list-none` class */
+@utility list-none {
+    &::-webkit-details-marker {
+        display: none;
+    }
+}
+
+/* Visibility switches at the end of the transition, so an element that slides out stays visible until it is gone */
+@utility transition-transform {
+    transition-property: transform, translate, scale, rotate, visibility;
+}
+
+/*
+ * Shorthand for `grid *:[grid-area:1/1]`,
+ * stacks all children in one cell, content aware unlike position absolute
+ */
+@utility stack {
+    display: grid;
+
+    > *,
+    > ::before,
+    > ::after {
+        grid-area: 1/1;
+    }
+}
+
+/* Wrapped flex items spread over balanced lines, browsers without flex-wrap: balance keep a plain wrap */
+@utility flex-wrap-balance {
+    flex-wrap: wrap;
+    flex-wrap: balance;
+}
