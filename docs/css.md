@@ -13,6 +13,7 @@ Or import only the modules you need:
 
 ```css
 @import "@hyva-themes/hyva-modules/css/theme.css";
+@import "@hyva-themes/hyva-modules/css/variants.css";
 @import "@hyva-themes/hyva-modules/css/prose.css";
 @import "@hyva-themes/hyva-modules/css/forms.css";
 @import "@hyva-themes/hyva-modules/css/validation.css";
@@ -51,6 +52,27 @@ The `lighter` and `darker` tints are derived with `color-mix()`, so overriding o
 ```
 
 The `on-*` colors are meant for text placed on top of that color, such as `bg-primary text-on-primary`.
+
+## Variants
+
+Custom variants for media features Tailwind has no variant for.
+
+| Variant               | Applies when                                                                       |
+| --------------------- | ---------------------------------------------------------------------------------- |
+| `transparency-safe`   | The visitor did not ask for reduced transparency (`prefers-reduced-transparency`). |
+| `transparency-reduce` | The visitor asked for reduced transparency.                                        |
+
+Use `transparency-safe` for translucent or blurred backgrounds, and give the element a solid background first:
+
+```html
+<div
+    class="bg-surface transparency-safe:bg-surface/80 transparency-safe:backdrop-blur-md"
+>
+    ...
+</div>
+```
+
+They are named after Tailwind's `motion-safe` and `motion-reduce`.
 
 ## Prose
 

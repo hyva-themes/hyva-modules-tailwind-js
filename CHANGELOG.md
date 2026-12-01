@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 -   A `utilities.css` module with the `stack` and `flex-wrap-balance` utilities.
+-   A `variants.css` module with the `transparency-safe` and `transparency-reduce` variants,
+    for translucent and blurred backgrounds that respect `prefers-reduced-transparency`.
 
 ### Changed
 

@@ -1,0 +1,7 @@
+/**
+ * Custom variants
+ */
+
+/* Named after motion-safe and motion-reduce, for prefers-reduced-transparency */
+@custom-variant transparency-safe (@media (prefers-reduced-transparency: no-preference));
+@custom-variant transparency-reduce (@media (prefers-reduced-transparency: reduce));

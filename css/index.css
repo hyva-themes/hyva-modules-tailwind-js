@@ -1,4 +1,5 @@
 @import "./theme.css";
+@import "./variants.css";
 
 @import "./prose.css";
 @import "./forms.css";

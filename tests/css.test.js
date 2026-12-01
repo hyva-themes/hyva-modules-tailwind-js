@@ -52,6 +52,22 @@ test("prose-headings variant scopes utilities to heading elements", async () => 
     );
 });
 
+test("transparency-safe wraps utilities in the reduced transparency query", async () => {
+    const css = await build(["transparency-safe:backdrop-blur-md"]);
+    assert.ok(
+        css.includes("prefers-reduced-transparency: no-preference"),
+        "should only apply without a reduced transparency preference"
+    );
+});
+
+test("transparency-reduce applies when reduced transparency is asked", async () => {
+    const css = await build(["transparency-reduce:bg-white"]);
+    assert.ok(
+        css.includes("prefers-reduced-transparency: reduce"),
+        "should only apply with a reduced transparency preference"
+    );
+});
+
 test("stack places every child in the same grid cell", async () => {
     const css = await build(["stack"]);
     assert.ok(css.includes("grid-area: 1/1"), "should stack the children");
