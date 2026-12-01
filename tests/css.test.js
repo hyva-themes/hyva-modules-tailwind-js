@@ -67,3 +67,38 @@ test("transparency-reduce applies when reduced transparency is asked", async () 
         "should only apply with a reduced transparency preference"
     );
 });
+
+test("stack places every child in the same grid cell", async () => {
+    const css = await build(["stack"]);
+    assert.ok(css.includes("grid-area: 1/1"), "should stack the children");
+});
+
+test("flex-wrap-balance falls back to a plain wrap", async () => {
+    const css = await build(["flex-wrap-balance"]);
+    assert.ok(
+        css.indexOf("flex-wrap: wrap") < css.indexOf("flex-wrap: balance"),
+        "balance should follow the plain wrap"
+    );
+});
+
+test("list-none hides the Safari details marker", async () => {
+    const css = await build(["list-none"]);
+    assert.ok(css.includes("::-webkit-details-marker"), "should hide the marker");
+});
+
+test("transition-transform also transitions visibility", async () => {
+    const css = await build(["transition-transform"]);
+    assert.ok(
+        css.includes("transition-property: transform, translate, scale, rotate, visibility"),
+        "should add visibility to the transitioned properties"
+    );
+});
+
+test("checkboxes and radios get a pointer cursor unless disabled", async () => {
+    const css = await build();
+    assert.match(
+        css,
+        /:not\(:disabled\)\s*\{\s*cursor: pointer;/,
+        "enabled controls should show a pointer cursor"
+    );
+});

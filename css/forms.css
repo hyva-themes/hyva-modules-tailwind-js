@@ -72,6 +72,10 @@
     :is([type="checkbox"], [type="radio"], .form-checkbox, .form-radio) {
         @apply form-input-control;
 
+        &:not(:disabled) {
+            cursor: pointer;
+        }
+
         &:focus {
             outline-color: var(--form-active-color);
         }

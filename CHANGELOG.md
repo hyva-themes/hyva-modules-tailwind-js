@@ -9,8 +9,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+-   A `utilities.css` module with the `stack` and `flex-wrap-balance` utilities.
 -   A `variants.css` module with the `transparency-safe` and `transparency-reduce` variants,
     for translucent and blurred backgrounds that respect `prefers-reduced-transparency`.
+
+### Changed
+
+-   `list-none` also hides the details marker of Safari.
+-   `transition-transform` also transitions `visibility`, so an element that slides out
+    with `invisible` stays visible until the transition ends.
+
+### Fixed
+
+-   Checkboxes and radios show a pointer cursor, unless they are disabled.
 
 ## [1.6.0] - 2026-11-24
 
