@@ -70,6 +70,8 @@ Use it for translucent or blurred backgrounds, and give the element a solid back
 </div>
 ```
 
+Tailwind's `not-` prefix gives the opposite, `not-transparency-safe:`, for styles that only apply when the visitor asked for reduced transparency.
+
 ## Prose
 
 A lightweight, unopinionated alternative to the `@tailwindcss/typography` plugin.

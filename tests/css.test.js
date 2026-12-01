@@ -59,3 +59,11 @@ test("transparency-safe wraps utilities in the reduced transparency query", asyn
         "should only apply without a reduced transparency preference"
     );
 });
+
+test("not-transparency-safe applies when reduced transparency is asked", async () => {
+    const css = await build(["not-transparency-safe:bg-white"]);
+    assert.ok(
+        css.includes("not (prefers-reduced-transparency: no-preference)"),
+        "should negate the reduced transparency query"
+    );
+});
