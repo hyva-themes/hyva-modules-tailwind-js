@@ -77,3 +77,12 @@ test("transition-transform also transitions visibility", async () => {
         "should add visibility to the transitioned properties"
     );
 });
+
+test("checkboxes and radios get a pointer cursor unless disabled", async () => {
+    const css = await build();
+    assert.match(
+        css,
+        /:not\(:disabled\)\s*\{\s*cursor: pointer;/,
+        "enabled controls should show a pointer cursor"
+    );
+});

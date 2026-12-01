@@ -17,6 +17,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 -   `transition-transform` also transitions `visibility`, so an element that slides out
     with `invisible` stays visible until the transition ends.
 
+### Fixed
+
+-   Checkboxes and radios show a pointer cursor, unless they are disabled.
+
 ## [1.6.0] - 2026-11-24
 
 ### Added
