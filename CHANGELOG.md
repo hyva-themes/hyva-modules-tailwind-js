@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-01
+
 ### Added
 
 -   A `utilities.css` module with the `stack` and `flex-wrap-balance` utilities.
@@ -277,7 +279,8 @@ Fixes and updates
 
 Initial Release 🎉
 
-[unreleased]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.5.0...HEAD
+[unreleased]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.6.1...HEAD
+[1.6.1]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.6.0...1.6.1
 [1.6.0]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.5.0...1.6.0
 [1.5.0]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.4.0...1.5.0
 [1.4.0]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.3.0...1.4.0
