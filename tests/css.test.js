@@ -51,3 +51,12 @@ test("prose-headings variant scopes utilities to heading elements", async () => 
         "should scope to heading elements"
     );
 });
+
+test("checkboxes and radios get a pointer cursor unless disabled", async () => {
+    const css = await build();
+    assert.match(
+        css,
+        /:not\(:disabled\)\s*\{\s*cursor: pointer;/,
+        "enabled controls should show a pointer cursor"
+    );
+});
