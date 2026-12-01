@@ -56,11 +56,12 @@ The `on-*` colors are meant for text placed on top of that color, such as `bg-pr
 
 Custom variants for media features Tailwind has no variant for.
 
-| Variant             | Applies when                                                                       |
-| ------------------- | ---------------------------------------------------------------------------------- |
-| `transparency-safe` | The visitor did not ask for reduced transparency (`prefers-reduced-transparency`). |
+| Variant               | Applies when                                                                       |
+| --------------------- | ---------------------------------------------------------------------------------- |
+| `transparency-safe`   | The visitor did not ask for reduced transparency (`prefers-reduced-transparency`). |
+| `transparency-reduce` | The visitor asked for reduced transparency.                                        |
 
-Use it for translucent or blurred backgrounds, and give the element a solid background first:
+Use `transparency-safe` for translucent or blurred backgrounds, and give the element a solid background first:
 
 ```html
 <div
@@ -70,7 +71,7 @@ Use it for translucent or blurred backgrounds, and give the element a solid back
 </div>
 ```
 
-Tailwind's `not-` prefix gives the opposite, `not-transparency-safe:`, for styles that only apply when the visitor asked for reduced transparency.
+They are named after Tailwind's `motion-safe` and `motion-reduce`.
 
 ## Prose
 
