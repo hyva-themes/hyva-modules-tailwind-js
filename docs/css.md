@@ -17,6 +17,7 @@ Or import only the modules you need:
 @import "@hyva-themes/hyva-modules/css/forms.css";
 @import "@hyva-themes/hyva-modules/css/validation.css";
 @import "@hyva-themes/hyva-modules/css/progress.css";
+@import "@hyva-themes/hyva-modules/css/utilities.css";
 @import "@hyva-themes/hyva-modules/css/fallback.css";
 ```
 
@@ -259,6 +260,24 @@ The variables are set on the element, so change them with a utility or your own 
     value="40"
     max="100"
 ></progress>
+```
+
+## Utilities
+
+Small utilities that Tailwind does not ship, and fixes for some built-in ones.
+
+| Utility                | What it does                                                                                                                                                                   |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `stack`                | Places every child, and the `::before` and `::after` of the element, in the same grid cell. The element sizes to its largest child, unlike stacking with `position: absolute`. |
+| `flex-wrap-balance`    | Wraps flex items over lines of about equal length. Browsers without `flex-wrap: balance` keep a plain wrap.                                                                    |
+| `list-none`            | Also hides the details marker of Safari, so a `<summary>` with `list-none` shows no triangle.                                                                                  |
+| `transition-transform` | Also transitions `visibility`. An element that is hidden with `invisible` while it slides out stays visible until the transition ends.                                         |
+
+```html
+<div class="stack">
+    <img src="banner.jpg" alt="" />
+    <p class="self-end p-4">Text on top of the image</p>
+</div>
 ```
 
 ## Fallback

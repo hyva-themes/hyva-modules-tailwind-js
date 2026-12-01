@@ -51,3 +51,29 @@ test("prose-headings variant scopes utilities to heading elements", async () => 
         "should scope to heading elements"
     );
 });
+
+test("stack places every child in the same grid cell", async () => {
+    const css = await build(["stack"]);
+    assert.ok(css.includes("grid-area: 1/1"), "should stack the children");
+});
+
+test("flex-wrap-balance falls back to a plain wrap", async () => {
+    const css = await build(["flex-wrap-balance"]);
+    assert.ok(
+        css.indexOf("flex-wrap: wrap") < css.indexOf("flex-wrap: balance"),
+        "balance should follow the plain wrap"
+    );
+});
+
+test("list-none hides the Safari details marker", async () => {
+    const css = await build(["list-none"]);
+    assert.ok(css.includes("::-webkit-details-marker"), "should hide the marker");
+});
+
+test("transition-transform also transitions visibility", async () => {
+    const css = await build(["transition-transform"]);
+    assert.ok(
+        css.includes("transition-property: transform, translate, scale, rotate, visibility"),
+        "should add visibility to the transitioned properties"
+    );
+});
