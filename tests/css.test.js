@@ -51,3 +51,11 @@ test("prose-headings variant scopes utilities to heading elements", async () => 
         "should scope to heading elements"
     );
 });
+
+test("transparency-safe wraps utilities in the reduced transparency query", async () => {
+    const css = await build(["transparency-safe:backdrop-blur-md"]);
+    assert.ok(
+        css.includes("prefers-reduced-transparency: no-preference"),
+        "should only apply without a reduced transparency preference"
+    );
+});

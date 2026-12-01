@@ -1,0 +1,6 @@
+/**
+ * Custom variants
+ */
+
+/* Translucent and blurred backgrounds only for visitors who did not ask for less transparency */
+@custom-variant transparency-safe (@media (prefers-reduced-transparency: no-preference));

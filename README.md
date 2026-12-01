@@ -129,6 +129,7 @@ serving as lightweight alternatives to the official Tailwind CSS plugins.
 | Module | Provides |
 | --- | --- |
 | `theme.css` | A default color palette, used until your own design tokens are generated. |
+| `variants.css` | Custom variants, such as `transparency-safe`. |
 | `prose.css` | Typography for long form content, an alternative to `@tailwindcss/typography`. |
 | `forms.css` | Basic form element styles, an alternative to `@tailwindcss/forms`. |
 | `validation.css` | Error styles for invalid fields, and utilities for their messages. |
