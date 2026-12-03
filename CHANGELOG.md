@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.2] - 2026-12-01
+
+### Added
+
+-   `--prose-brand` and `--prose-stroke` theme variables, to change the accent
+    and border colors of every `prose` block at once.
+
 ## [1.6.1] - 2026-12-01
 
 ### Added

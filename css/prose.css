@@ -6,6 +6,11 @@
  * Defaults inspired by @fylgja/base
  */
 
+@theme inline {
+    --prose-brand: var(--color-primary);
+    --prose-stroke: var(--color-gray-400);
+}
+
 @utility prose {
     --text-flow: 1em 1rem;
     --separator-flow: 2.5em;
@@ -19,13 +24,13 @@
     --h2-size: 2em;
     --h3-size: 1.625em;
     --h4-size: 1.375em;
-    --marker-color: var(--color-primary);
-    --link-color: var(--color-primary);
+    --marker-color: var(--prose-brand);
+    --link-color: var(--prose-brand);
     --link-weight: 500;
-    --blockquote-color: var(--color-primary);
+    --blockquote-color: var(--prose-brand);
     --table-py: --spacing(3);
     --table-px: --spacing(2);
-    --table-stroke: var(--color-gray-400);
+    --table-stroke: var(--prose-stroke);
     --table-bg: canvas;
     --table-color: canvastext;
 

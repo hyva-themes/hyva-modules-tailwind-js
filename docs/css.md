@@ -104,17 +104,30 @@ Every rule uses `:where()`, so any utility on a child element still wins.
 | `--h1-size` to `--h4-size` | `3em`, `2em`, `1.625em`, `1.375em` | Font size per heading level.                           |
 | `--h-weight`               | `600`                              | Heading font weight.                                   |
 | `--h-line`                 | `1.1`                              | Heading line height.                                   |
-| `--marker-color`           | `--color-primary`                  | Color of list markers.                                 |
-| `--link-color`             | `--color-primary`                  | Link color.                                            |
+| `--marker-color`           | `--prose-brand`                    | Color of list markers.                                 |
+| `--link-color`             | `--prose-brand`                    | Link color.                                            |
 | `--link-weight`            | `500`                              | Link font weight.                                      |
-| `--blockquote-color`       | `--color-primary`                  | Color of the blockquote border.                        |
+| `--blockquote-color`       | `--prose-brand`                    | Color of the blockquote border.                        |
 | `--table-py`               | `--spacing(3)`                     | Block padding of table cells.                          |
 | `--table-px`               | `--spacing(2)`                     | Inline padding of table cells.                         |
-| `--table-stroke`           | `--color-gray-400`                 | Table border color.                                    |
+| `--table-stroke`           | `--prose-stroke`                   | Table border color.                                    |
 | `--table-bg`               | `canvas`                           | Table cell background.                                 |
 | `--table-color`            | `canvastext`                       | Table cell text color.                                 |
 
-Set them on the element for a single block, or in your stylesheet for every `prose` block:
+The brand and stroke colors are shared theme variables, so one override changes every `prose` block:
+
+| Variable         | Default            | Used by                                                 |
+| ---------------- | ------------------ | ------------------------------------------------------- |
+| `--prose-brand`  | `--color-primary`  | `--marker-color`, `--link-color`, `--blockquote-color`. |
+| `--prose-stroke` | `--color-gray-400` | `--table-stroke`.                                       |
+
+```css
+@theme inline {
+    --prose-brand: var(--color-secondary);
+}
+```
+
+Set the other variables on the element for a single block, or in your stylesheet for every `prose` block:
 
 ```html
 <div class="prose [--link-color:var(--color-secondary)]"></div>
