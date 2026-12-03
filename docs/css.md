@@ -38,7 +38,7 @@ Provides a default color palette, so a theme has working colors before its own d
 | `--color-secondary-lighter` | `--color-secondary` mixed with 20% white |
 | `--color-secondary-darker`  | `--color-secondary` mixed with 20% black |
 | `--color-on-secondary`      | `--color-white`                          |
-| `--color-background`        | `--color-gray-50`                        |
+| `--color-bg`                | `--color-gray-50`                        |
 | `--color-surface`           | `--color-white`                          |
 | `--color-ink`               | `--color-gray-950`                       |
 | `--color-ink-muted`         | `--color-gray-600`                       |

@@ -1,7 +1,7 @@
 /* Default theme variables for Hyva Themes */
 
 @theme {
-    --color-background: var(--color-gray-50);
+    --color-bg: var(--color-gray-50);
     --color-surface: var(--color-white);
     --color-ink: var(--color-gray-950);
     --color-ink-muted: var(--color-gray-600);
