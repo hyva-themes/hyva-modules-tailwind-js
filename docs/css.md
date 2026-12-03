@@ -106,7 +106,7 @@ Every rule uses `:where()`, so any utility on a child element still wins.
 | `--h-line`                 | `1.1`                              | Heading line height.                                   |
 | `--marker-color`           | `--prose-brand`                    | Color of list markers.                                 |
 | `--link-color`             | `--prose-brand`                    | Link color.                                            |
-| `--link-weight`            | `500`                              | Link font weight.                                      |
+| `--link-weight`            | `500`                              | Link weight, except in headings and `strong`.          |
 | `--blockquote-color`       | `--prose-brand`                    | Color of the blockquote border.                        |
 | `--table-py`               | `--spacing(3)`                     | Block padding of table cells.                          |
 | `--table-px`               | `--spacing(2)`                     | Inline padding of table cells.                         |

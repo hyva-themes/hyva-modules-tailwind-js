@@ -107,12 +107,15 @@
 
     :where(:any-link) {
         color: var(--link-color);
-        font-weight: var(--link-weight);
         text-decoration: underline;
 
         &:hover {
             text-decoration: none;
         }
+    }
+
+    :where(:not(h1, h2, h3, h4, h5, h6, strong) > a) {
+        font-weight: var(--link-weight);
     }
 
     :where(table) {
