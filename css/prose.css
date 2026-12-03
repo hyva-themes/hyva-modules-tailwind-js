@@ -15,8 +15,8 @@
     --text-flow: 1em 1rem;
     --separator-flow: 2.5em;
     --list-flow: 0.5em;
-    --h-color: initial;
-    --h-family: initial;
+    --h-color: currentcolor;
+    --h-family: var(--font-heading);
     --h-size: 1.125em;
     --h-weight: 600;
     --h-line: 1.1;

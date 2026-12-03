@@ -98,8 +98,8 @@ Every rule uses `:where()`, so any utility on a child element still wins.
 | -------------------------- | ---------------------------------- | ------------------------------------------------------ |
 | `--text-flow`              | `1em 1rem`                         | Block margin of headings, paragraphs, lists and `pre`. |
 | `--separator-flow`         | `2.5em`                            | Block margin of `blockquote`, `figure` and `hr`.       |
-| `--h-color`                | `initial`                          | Heading color.                                         |
-| `--h-family`               | `initial`                          | Heading font family.                                   |
+| `--h-color`                | `currentcolor`                     | Heading color.                                         |
+| `--h-family`               | `--font-heading`                   | Heading font family.                                   |
 | `--h-size`                 | `1.125em`                          | Font size of `h5` and `h6`.                            |
 | `--h1-size` to `--h4-size` | `3em`, `2em`, `1.625em`, `1.375em` | Font size per heading level.                           |
 | `--h-weight`               | `600`                              | Heading font weight.                                   |
@@ -135,12 +135,12 @@ Set the other variables on the element for a single block, or in your stylesheet
 
 ```css
 .prose {
-    --h-family: var(--font-heading);
     --h-color: var(--color-ink);
+    --link-weight: 600;
 }
 ```
 
-To set `--h-family` from a font managed by `hyva-fonts`, see [Where the CSS variables go](./fonts.md#where-the-css-variables-go).
+Headings use `--font-heading` when the theme defines it, and inherit the font of the block otherwise. To set it from a font managed by `hyva-fonts`, see [Where the CSS variables go](./fonts.md#where-the-css-variables-go).
 
 ### Element modifiers
 
