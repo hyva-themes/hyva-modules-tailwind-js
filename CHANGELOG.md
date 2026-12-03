@@ -299,7 +299,8 @@ Fixes and updates
 
 Initial Release 🎉
 
-[unreleased]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.6.1...HEAD
+[unreleased]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.6.2...HEAD
+[1.6.2]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.6.1...1.6.2
 [1.6.1]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.6.0...1.6.1
 [1.6.0]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.5.0...1.6.0
 [1.5.0]: https://github.com/hyva-themes/hyva-modules-tailwind-js/compare/1.4.0...1.5.0
