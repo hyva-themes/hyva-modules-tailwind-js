@@ -18,6 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 -   `prose` headings use the `--font-heading` font when the theme defines it,
     and the text color of the block (`currentcolor`) by default.
+-   `prose` links are underlined, and lose the underline on hover.
+    This is for accessibility. A link that has the same color as the text
+    still shows as a link.
 
 ## [1.6.1] - 2026-12-01
 

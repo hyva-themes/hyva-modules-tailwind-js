@@ -108,9 +108,10 @@
     :where(:any-link) {
         color: var(--link-color);
         font-weight: var(--link-weight);
+        text-decoration: underline;
 
         &:hover {
-            text-decoration: underline;
+            text-decoration: none;
         }
     }
 
