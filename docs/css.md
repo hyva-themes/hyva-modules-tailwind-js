@@ -179,23 +179,27 @@ The `form-input`, `form-textarea`, `form-select`, `form-multiselect`, `form-chec
 apply the same styles to other elements, matching the class names of `@tailwindcss/forms`.
 
 On focus, the border and outline switch to `--form-active-color`.
+Disabled text fields, and read only text fields that are not focused, get a lighter dashed border.
+Disabled checkboxes and radios get the lighter border color only.
 
 ### Variables
 
 The variables are declared in `@theme`, so override them in your own `@theme` block:
 
-| Variable               | Default            | Description                                    |
-| ---------------------- | ------------------ | ---------------------------------------------- |
-| `--form-py`            | `--spacing(2)`     | Block padding of text fields.                  |
-| `--form-px`            | `--spacing(3)`     | Inline padding of text fields.                 |
-| `--form-radius`        | `--radius-lg`      | Border radius of text fields.                  |
-| `--form-stroke`        | `--color-gray-400` | Border color.                                  |
-| `--form-bg`            | `--color-white`    | Background color.                              |
-| `--form-color`         | `--color-ink`      | Text color.                                    |
-| `--form-active-color`  | `--color-primary`  | Focus color, and the fill of checked controls. |
-| `--select-icon`        | chevron SVG        | The `select` icon, as a `url()`.               |
-| `--select-icon-size`   | `1.25em`           | Size of the `select` icon.                     |
-| `--select-icon-offset` | `0.8rem`           | Distance of the `select` icon from the edge.   |
+| Variable                       | Default                        | Description                                         |
+| ------------------------------ | ------------------------------ | --------------------------------------------------- |
+| `--form-py`                    | `--spacing(2)`                 | Block padding of text fields.                       |
+| `--form-px`                    | `--spacing(3)`                 | Inline padding of text fields.                      |
+| `--form-radius`                | `--radius-lg`                  | Border radius of text fields.                       |
+| `--form-stroke`                | `--color-gray-400`             | Border color.                                       |
+| `--form-bg`                    | `--color-white`                | Background color.                                   |
+| `--form-color`                 | `--color-ink`                  | Text color.                                         |
+| `--form-active-color`          | `--color-primary`              | Focus color, and the fill of checked controls.      |
+| `--form-disabled-stroke`       | `--form-stroke` at 80% opacity | Border color of disabled and read only fields.      |
+| `--form-disabled-border-style` | `dashed`                       | Border style of disabled and read only text fields. |
+| `--select-icon`                | chevron SVG                    | The `select` icon, as a `url()`.                    |
+| `--select-icon-size`           | `1.25em`                       | Size of the `select` icon.                          |
+| `--select-icon-offset`         | `0.8rem`                       | Distance of the `select` icon from the edge.        |
 
 ```css
 @theme {

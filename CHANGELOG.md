@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.3] - 2026-12-04
+
+### Fixed
+
+-   Disabled text fields, and read only text fields that are not focused,
+    now look different from editable ones, with a lighter dashed border.
+    Disabled checkboxes and radios get the lighter border color.
+    Change it with `--form-disabled-stroke` and `--form-disabled-border-style`.
+
 ## [1.6.2] - 2026-12-03
 
 ### Added

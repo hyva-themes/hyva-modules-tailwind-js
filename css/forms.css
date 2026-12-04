@@ -18,6 +18,8 @@
     --form-bg: var(--color-white);
     --form-color: var(--color-ink, currentcolor);
     --form-active-color: var(--color-primary);
+    --form-disabled-stroke: color-mix(in srgb, var(--form-stroke) 80%, #0000);
+    --form-disabled-border-style: dashed;
 
     --select-icon: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="hsl(0 0% 0%)"><path d="m6 9 6 6 6-6"/></svg>');
     --select-icon-size: 1.25em;
@@ -52,6 +54,11 @@
             border-color: var(--form-active-color);
             outline-color: var(--form-active-color);
         }
+
+        &:is(:disabled, [readonly]:not(:focus)) {
+            border-color: var(--form-disabled-stroke);
+            border-style: var(--form-disabled-border-style);
+        }
     }
 
     :is(select:where(:not([size]:not([size="1"]), [multiple])), .form-select) {
@@ -83,6 +90,10 @@
         &:focus,
         &:checked {
             border-color: var(--form-active-color);
+        }
+
+        &:disabled {
+            border-color: var(--form-disabled-stroke);
         }
     }
 
