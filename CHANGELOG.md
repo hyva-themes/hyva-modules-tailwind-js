@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.6.3] - 2026-12-04
 
+### Changed
+
+-   Disabled text fields, checkboxes and radios show a `not-allowed` cursor.
+
 ### Fixed
 
 -   Disabled text fields, and read only text fields that are not focused,

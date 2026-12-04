@@ -59,6 +59,10 @@
             border-color: var(--form-disabled-stroke);
             border-style: var(--form-disabled-border-style);
         }
+
+        &:disabled {
+            cursor: not-allowed;
+        }
     }
 
     :is(select:where(:not([size]:not([size="1"]), [multiple])), .form-select) {
@@ -78,10 +82,7 @@
 
     :is([type="checkbox"], [type="radio"], .form-checkbox, .form-radio) {
         @apply form-input-control;
-
-        &:not(:disabled) {
-            cursor: pointer;
-        }
+        cursor: pointer;
 
         &:focus {
             outline-color: var(--form-active-color);
@@ -94,6 +95,7 @@
 
         &:disabled {
             border-color: var(--form-disabled-stroke);
+            cursor: not-allowed;
         }
     }
 
