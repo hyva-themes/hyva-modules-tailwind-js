@@ -94,11 +94,30 @@ test("transition-transform also transitions visibility", async () => {
     );
 });
 
-test("checkboxes and radios get a pointer cursor unless disabled", async () => {
+test("checkboxes and radios get a pointer cursor, and not-allowed when disabled", async () => {
+    const css = await build();
+    const controls = css.slice(
+        css.indexOf(':is([type="checkbox"], [type="radio"]'),
+        css.indexOf(':is([type="checkbox"], .form-checkbox)')
+    );
+    assert.ok(controls.includes("cursor: pointer;"), "enabled controls should show a pointer cursor");
+    assert.match(
+        controls,
+        /&:disabled\s*\{[^}]*cursor: not-allowed;/,
+        "disabled controls should show a not-allowed cursor"
+    );
+});
+
+test("disabled text fields get a not-allowed cursor, read only fields do not", async () => {
     const css = await build();
     assert.match(
         css,
-        /:not\(:disabled\)\s*\{\s*cursor: pointer;/,
-        "enabled controls should show a pointer cursor"
+        /&:disabled\s*\{\s*cursor: not-allowed;\s*\}/,
+        "disabled text fields should show a not-allowed cursor"
+    );
+    assert.doesNotMatch(
+        css,
+        /\[readonly\]:not\(:focus\)\)\s*\{[^}]*cursor/,
+        "read only text fields should keep the default cursor"
     );
 });
