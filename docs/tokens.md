@@ -86,7 +86,7 @@ If you only need a few simple tokens, you can also create the tokens directly in
 {
     "tokens": {
         "values": {
-            "colors": {
+            "color": {
                 "primary": {
                     "lighter": "oklch(62.3% 0.214 259.815)",
                     "DEFAULT": "oklch(54.6% 0.245 262.881)",
